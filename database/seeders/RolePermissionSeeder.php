@@ -128,6 +128,7 @@ class RolePermissionSeeder extends Seeder
             'manage-open-stock',
             'view order',
             'update order',
+            'view pending-order-payload',
             'view cod-management',
             'view cod-management-report',
             'edit cod-management',
@@ -169,7 +170,8 @@ class RolePermissionSeeder extends Seeder
                 'create permission',
                 'edit permission',
                 'delete permission',
-                'view permission'
+                'view permission',
+                'view pending-order-payload',
             ])
             ->get();
 
